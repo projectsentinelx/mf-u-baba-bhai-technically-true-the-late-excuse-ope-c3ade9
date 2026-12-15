@@ -19,7 +19,7 @@ import os
 
 LINE = (
     "Sorry I'm late \u2014 the self-checkout flagged my own bread as stolen, "
-    "and I stayed until a human agreed I wasn't."
+    "and the woman behind me agreed with the machine."
 )
 
 

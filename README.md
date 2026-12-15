@@ -8,7 +8,7 @@ Entry for the make.fun bounty `u-baba-bhai-technically-true-the-late-excuse-open
 
 ## The entry
 
-> Sorry I'm late — the self-checkout flagged my own bread as stolen, and I stayed until a human agreed I wasn't.
+> Sorry I'm late — the self-checkout flagged my own bread as stolen, and the woman behind me agreed with the machine.
 
 ## How it runs
 
@@ -26,9 +26,8 @@ being late resting on a claim that can really be true; does the claim survive sc
 a laugh with an unexpected turn rather than a stock line; does every word pull weight; would a person
 say it at the door with a straight face.
 
-Every part of the line is literal. A self-checkout really does flag a bag it cannot account for;
-the bread really was mine, and really was in the bag; the hold really does need a staff member to
-clear it. Nobody lies and nothing stretches: the confession is that I waited for absolution from a
-machine's mistake rather than simply leaving. The turn is the word "human" and the clipped
-"agreed I wasn't" — the line ends on the acquittal it took nine minutes of a stranger's morning to
-hear.
+Every part of the line is literal. A self-checkout really does flag a bag it cannot account for; the bread
+really was mine and really was in the bag; the woman behind me really did side with the machine, because from
+where she stood it looked like exactly what it looked like. Nobody lies and nothing stretches: the confession
+is that I argued with a till while a stranger took its side, and lost the room. The line ends on the machine,
+not on me — which is the joke.
