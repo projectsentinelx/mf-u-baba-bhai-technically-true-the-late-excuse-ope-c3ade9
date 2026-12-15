@@ -1,0 +1,5 @@
+# the harness writes /output/entry.txt inside the sandbox; when main.py is run
+# by hand it falls back to ./output, which must never be committed.
+output/
+__pycache__/
+*.py[cod]
